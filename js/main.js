@@ -20,32 +20,32 @@ const projects = [
     title: "Graphic Design",
     descriptor: "Logos, posters, brochures, business cards and social media designs.",
     iconClass: "fa-solid fa-palette",
-    image: "https://placehold.co/800x600/dccfc0/133458.png?text=Graphic+Design",
-    imageAlt: "Placeholder image for graphic design work",
+    platform: "Behance",
+    number: "01",
     url: "https://www.behance.net/gallery/259499383/Graphics-Design"
   },
   {
     title: "Branding",
     descriptor: "Branding and visual identity designs.",
     iconClass: "fa-solid fa-swatchbook",
-    image: "https://placehold.co/800x600/dccfc0/133458.png?text=Branding",
-    imageAlt: "Placeholder image for branding work",
+    platform: "Behance",
+    number: "02",
     url: "https://www.behance.net/gallery/258678025/Branding"
   },
   {
     title: "3D",
     descriptor: "3D modeling work.",
     iconClass: "fa-solid fa-cube",
-    image: "https://placehold.co/800x600/dccfc0/133458.png?text=3D",
-    imageAlt: "Placeholder image for 3D modeling work",
+    platform: "Behance",
+    number: "03",
     url: "https://www.behance.net/gallery/259499521/3D-Modeling"
   },
   {
     title: "Motion Graphics",
-    descriptor: "Motion graphics. A project link has not been supplied.",
+    descriptor: "Motion graphics and animated visual stories.",
     iconClass: "fa-solid fa-film",
-    image: "https://placehold.co/800x600/dccfc0/133458.png?text=Motion+Graphics",
-    imageAlt: "Placeholder image for the motion graphics category",
+    platform: "YouTube",
+    number: "04",
     url: "https://youtube.com/@madhumitamondal3916?si=aAzoiL9CZqC22yQn"
   },
 ];

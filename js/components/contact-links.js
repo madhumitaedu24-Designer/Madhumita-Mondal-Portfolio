@@ -7,6 +7,7 @@ function createIcon(iconClass) {
 
 function createItem({ iconClass, label, value, href, external, note }) {
   const item = document.createElement("li");
+  item.className = `contact-details__card contact-details__card--${label.toLowerCase()}`;
   item.append(createIcon(iconClass));
 
   const text = document.createElement("div");

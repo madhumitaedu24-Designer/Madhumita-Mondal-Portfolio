@@ -16,13 +16,14 @@ export function createProjectCard(project) {
   const media = document.createElement("div");
   media.className = "project-card__media";
 
-  const image = document.createElement("img");
-  image.className = "project-card__image";
-  image.src = project.image;
-  image.alt = project.imageAlt;
-  image.width = 800;
-  image.height = 600;
-  media.append(image);
+  const platform = createText("span", "project-card__platform", project.platform);
+  const mediaIcon = document.createElement("i");
+  mediaIcon.className = project.iconClass;
+  mediaIcon.setAttribute("aria-hidden", "true");
+
+  const number = createText("span", "project-card__number", project.number);
+  number.setAttribute("aria-hidden", "true");
+  media.append(platform, mediaIcon, number);
 
   const body = document.createElement("div");
   body.className = "project-card__body";
@@ -30,13 +31,7 @@ export function createProjectCard(project) {
   const title = document.createElement("h3");
   title.className = "project-card__title";
 
-  const icon = document.createElement("i");
-  icon.className = project.iconClass;
-  icon.setAttribute("aria-hidden", "true");
-
-  const label = document.createElement("span");
-  label.textContent = project.title;
-  title.append(icon, label);
+  title.textContent = project.title;
 
   body.append(
     title,
